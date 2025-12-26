@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard - E-Commerce</title>
+<link rel="stylesheet" href="../CSS/admin.css">
+</head>
+<body>
+<header>
+    <h1>Admin Dashboard</h1>
+    <div class="controls">
+        <button id="theme-toggle">Toggle Theme</button>
+        <button class="btn-accent">Export</button>-+
+        <button class="btn-danger">Reset</button>
+    </div>
+    <nav>
+            <ul>
+                <li><a href="buyer.html" class="active">Buyer</a></li>   
+                <li><a href="artisan.html">Artisan</a></li>
+                <li><a href="admin.html">Admin</a></li>
+                 <a href="workshop.html">Workshop</a>
+            </ul>
+</header>
+<main>
+    <section class="panel">
+        <h2>Product Manager</h2>
+        <form id="productForm">
+            <input type="text" id="productName" placeholder="Product Name" required>
+            <input type="number" id="productPrice" placeholder="Price" required>
+            <input type="text" id="productImage" placeholder="Image URL">
+            <textarea id="productDesc" placeholder="Description"></textarea>
+            <button type="submit" class="btn-accent">Add Product</button>
+            <button type="reset" class="btn-danger">Clear</button>
+        </form>
+
+        <div id="productList" style="margin-top: 15px;"></div>
+    </section>
+    <section class="panel">
+        <h2>Catalog Preview</h2>
+        <div id="catalogGrid"></div>
+    </section>
+    <section class="panel">
+        <h2>Cart</h2>
+        <div id="cartItems"></div>
+        <div id="cart-summary">
+            <p id="cart-total">Total: ₹0</p>
+            <button id="checkoutBtn" class="btn-accent">Checkout</button>
+            <button id="clearCartBtn" class="btn-danger">Clear Cart</button>
+        </div>
+    </section>
+</main>
+<script src="../CSS/admin.js"></script>
+</body>
+</html>
